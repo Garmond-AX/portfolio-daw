@@ -1,7 +1,10 @@
-
 # Personal Portfolio
 
 A personal portfolio website designed to showcase my projects, technical skills, academic background, and professional development as a web developer.
+
+## Preview
+
+![Personal Portfolio Preview](img/portfolio-preview.png)
 
 ## Live Demo
 
@@ -12,6 +15,8 @@ A personal portfolio website designed to showcase my projects, technical skills,
 This project serves as a central platform for presenting my work and documenting my progress as a Web Application Development student.
 
 The website features a minimalist visual identity, responsive design, and a consistent interface built with native web technologies, without external frameworks.
+
+The website is currently available in Spanish.
 
 ## Features
 
@@ -70,9 +75,20 @@ portfolio-daw/
 
 ## Getting Started
 
+### Requirements
+
+- A modern web browser.
+- Visual Studio Code with Live Server (optional).
+
+### Local Usage
+
 No package installation or build process is required.
 
-For authorized local use, open `index.html` in a modern web browser or serve the project using the Live Server extension in Visual Studio Code.
+For authorized local use:
+
+1. Open the project directory.
+2. Open `index.html` in a web browser or launch it using Live Server.
+3. Navigate through the portfolio sections and explore the featured projects.
 
 ## Deployment
 
