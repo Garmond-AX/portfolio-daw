@@ -1,13 +1,9 @@
 Copyright (c) 2026 David García
 
-Todos los derechos reservados.
+All rights reserved.
 
-El código fuente, el diseño y los componentes originales de este proyecto
-son propiedad de su autor.
+The source code, design, and original components of this project are the intellectual property of their author.
 
-No se concede permiso para copiar, modificar, redistribuir o utilizar
-este material en otros proyectos sin autorización previa y por escrito
-del titular de los derechos.
+No permission is granted to copy, modify, redistribute, or use this material in other projects without the prior written authorization of the copyright holder, except as permitted by applicable law.
 
-Este aviso no sustituye las licencias de terceros ni se aplica a
-materiales cuyos derechos pertenezcan a otras personas.
+This notice does not supersede third-party licenses or apply to materials whose rights belong to other parties.
