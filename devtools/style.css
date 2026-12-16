@@ -75,7 +75,7 @@ textarea:focus-visible {
 /* HEADER */
 
 .topbar {
-    width: min(1180px, calc(100% - 48px));
+    width: min(1380px, calc(100% - 48px));
     margin: 0 auto;
     min-height: 86px;
     display: flex;
@@ -133,7 +133,7 @@ textarea:focus-visible {
 /* MAIN AND HERO */
 
 .container {
-    width: min(1180px, calc(100% - 48px));
+    width: min(1380px, calc(100% - 48px));
     margin: 0 auto;
 }
 
@@ -176,12 +176,14 @@ textarea:focus-visible {
 
 .tools-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .tool-card {
+    display: flex;
+    flex-direction: column;
     min-width: 0;
     padding: 27px;
     background: linear-gradient(145deg, #151517, #101012);
@@ -343,7 +345,7 @@ textarea:focus,
 
 .button-secondary {
     width: 100%;
-    margin-top: 2px;
+    margin-top: auto;
     background: transparent;
     border-color: #36363c;
     color: #c4c4cb;
@@ -355,8 +357,8 @@ textarea:focus,
 
 .button-primary {
     width: 100%;
-    margin-top: 20px;
-    min-height: 47px;
+    margin-top: auto;
+    min-height: 42px;
     background: linear-gradient(135deg, #e5e5e9, #b9b9c2);
     color: #111113;
     border-color: #ededf0;
@@ -430,6 +432,7 @@ textarea:focus,
 .options-list {
     display: grid;
     gap: 13px;
+    margin-bottom: 20px;
 }
 
 .option {
@@ -484,10 +487,27 @@ textarea:focus,
 
 /* RESPONSIVE */
 
-@media (min-width: 1000px) {
+/* Reserve equal feedback space so the main buttons align. */
+.tool-card:not(:last-child)::after {
+    content: "";
+    display: block;
+    flex-shrink: 0;
+    height: 30px;
+}
+
+#text-input {
+    flex: 1;
+}
+
+@media (min-width: 701px) and (max-width: 1099px) {
+    .tools-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .tool-card:last-child {
         grid-column: 1 / -1;
-        max-width: calc(50% - 10px);
+        width: calc((100% - 20px) / 2);
+        justify-self: center;
     }
 }
 
@@ -525,6 +545,10 @@ textarea:focus,
 
     .card-description {
         min-height: 0;
+    }
+
+    .tool-card:not(:last-child)::after {
+        display: none;
     }
 }
 
